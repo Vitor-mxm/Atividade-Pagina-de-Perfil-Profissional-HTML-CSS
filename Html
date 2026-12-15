@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Escolar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <h1>Calculadora Escolar</h1>
+
+        <form id="formulario">
+
+            <label for="nota1">Primeira nota</label>
+            <input type="number" id="nota1">
+
+            <label for="nota2">Segunda nota</label>
+            <input type="number" id="nota2">
+
+            <button type="button" id="calcular">
+                Calcular média
+            </button>
+
+            <button type="button" id="limpar">
+                Limpar
+            </button>
+
+        </form>
+
+        <h2 id="resultado">Aguardando notas...</h2>
+
+        <p id="situacao"></p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+
+--------------------------------css----------------------------
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+}
+
+.container {
+    width: 400px;
+    margin: 80px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: #263b59;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+#limpar {
+    background-color: #64748b;
+}
+
+#resultado,
+#situacao {
+    text-align: center;
+}
